@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Cold temperature icon</title>
+  <desc id="desc">Weather app icon for 15 to 19 degrees Celsius, using a blue thermometer and small snowflake.</desc>
+  <defs>
+    <linearGradient id="bulb" x1="0" x2="0" y1="20" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>`r`n  <g transform="translate(8 6) scale(0.88)">`r`n<circle cx="91" cy="33" r="17" fill="#ecfeff"/>
+  <g fill="none" stroke="#67e8f9" stroke-linecap="round" stroke-width="4">
+    <path d="M91 14v38M74 24l34 19M74 43l34-19"/>
+  </g>
+  <path fill="#f8fafc" stroke="#0f172a" stroke-linejoin="round" stroke-width="5" d="M50 17a15 15 0 0 1 15 15v45.6a29 29 0 1 1-30 0V32a15 15 0 0 1 15-15Z"/>
+  <path fill="url(#bulb)" d="M50 30a5 5 0 0 1 5 5v51.2a17 17 0 1 1-10 0V35a5 5 0 0 1 5-5Z"/>
+  <g stroke="#0f172a" stroke-linecap="round" stroke-width="4">
+    <path d="M65 39h10M65 54h10M65 69h10"/>
+  </g>
+  </g>
+</svg>

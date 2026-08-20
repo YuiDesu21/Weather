@@ -1,0 +1,233 @@
+:root {
+    --primaryText:  #FFFFFF;
+    --secondaryText: #000000;
+    --save:#22C55E;
+    --cancel: #F34235;
+    --spacing: 1rem;
+    --place: 2.5rem;
+    --heading: 2rem;
+    --bodyText: 1rem;
+    --supportText: #D9D9D9;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
+/* App */
+
+main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-block: var(--spacing);
+}
+
+.container {
+    width: min(100% - 2rem, 500px);
+    margin-inline: auto;
+}
+
+.app {
+    background-color: var(--secondaryText);
+    border-radius: 32px;
+    padding: var(--spacing);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing);
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title h1 {
+    color: var(--primaryText);
+    font-weight: 700;
+    font-size: var(--heading);
+}
+
+
+.content {
+    background-color: var(--primaryText);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing);
+
+    border-radius: 16px;
+    padding: 1rem;
+}
+
+.view {
+    
+    height: 100%;
+    
+
+    display: grid;
+    grid-template-rows: repeat(3, min-content);
+    gap: var(--spacing);
+
+    align-items: start;
+
+}
+
+.addlocation {
+    display: flex;
+    gap: 1rem;
+
+    align-items: start;
+}
+
+.addlocation h2 {
+    font-size: var(--heading);
+    font-weight: 500;
+}
+
+.addlocation button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: var(--place);
+    width: var(--place);
+
+    font-weight: 800;
+    font-size: var(--place);
+    background-color: #22C55E;
+    border-style: none;
+    border-radius: 12px;
+
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: ease 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.maps {
+    background-color: var(--supportText);
+    
+    border-radius: 8px;
+
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+
+    padding: var(--spacing);
+
+    flex-wrap: wrap;
+}
+
+.maps h2 {
+    font-size: var(--place);
+}
+
+.temperature {
+    display: flex;
+    gap: 0.25 rem;
+    align-items: center;
+}
+
+.temperature h3 {
+    font-size: var(--place);
+    font-weight: 400;
+}
+
+.temperature img {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+}
+
+.map-name {
+    display: flex;
+    gap: var(--spacing);
+    align-items: center;
+}
+.map-name img {
+    width: 35px;
+    height: 35px;
+}
+
+.map-name button {
+    background: none;
+    border: none;
+    padding: 0;
+
+    cursor: pointer;
+    transition: ease 0.3s;
+}
+
+.hidden {
+    display: none;
+}
+
+.form {
+    display: flex;
+    gap: var(--spacing);
+    background-color: var(--supportText);
+    height: 100%;
+    padding: var(--spacing);
+    border-radius: 8px;
+
+    align-items: center;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+
+    flex: 3;
+    
+    gap: 0.5rem;
+}
+
+.card-buttons {
+    display: flex;
+    height: 100%;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.5rem;
+    
+    align-items: center;
+}
+
+.buttons {
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+
+    border: none;
+    word-break: break-word;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    color: var(--primaryText);
+    cursor: pointer;
+}
+
+.card  input {
+    border-radius: 4px;
+    border: none;
+}
+
+.saveButton {
+    background-color: var(--save);
+}
+
+.cancelButton {
+    background-color: var(--cancel);
+}
+

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Warm temperature icon</title>
+  <desc id="desc">Weather app icon for 30 to 34 degrees Celsius, using an amber thermometer and bright sun.</desc>
+  <defs>
+    <linearGradient id="bulb" x1="0" x2="0" y1="20" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>`r`n  <g transform="translate(8 6) scale(0.88)">`r`n<circle cx="91" cy="35" r="20" fill="#facc15" stroke="#ea580c" stroke-width="5"/>
+  <g stroke="#ea580c" stroke-linecap="round" stroke-width="5">
+    <path d="M91 5v9M91 56v9M61 35h9M112 35h9M70 14l7 7M105 49l7 7M112 14l-7 7M77 49l-7 7"/>
+  </g>
+  <path fill="#f8fafc" stroke="#0f172a" stroke-linejoin="round" stroke-width="5" d="M50 17a15 15 0 0 1 15 15v45.6a29 29 0 1 1-30 0V32a15 15 0 0 1 15-15Z"/>
+  <path fill="url(#bulb)" d="M50 30a5 5 0 0 1 5 5v51.2a17 17 0 1 1-10 0V35a5 5 0 0 1 5-5Z"/>
+  <g stroke="#0f172a" stroke-linecap="round" stroke-width="4">
+    <path d="M65 39h10M65 54h10M65 69h10"/>
+  </g>
+  </g>
+</svg>

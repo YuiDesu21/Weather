@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        
+    </header>
+    <main>
+        <div class="container">
+            <section class="app">
+
+                <div class="title">
+                    <h1>
+                        Home City Temperature
+                    </h1>
+                </div>
+
+                <div class="content">
+
+                    <div class="maps">
+                        <h2>Iligan</h2>
+                        <div class="temperature">
+                            <img src="src/temp-30-34-warm.svg">
+                            <h3 class="temperature-iligan">30°C</h3>
+                        </div>
+                    </div>
+
+                    <div class="view">
+
+                        <div class="maps hidden" id="card-1">
+                            <div class="map-name">
+                                <h2 class="place-1">Place 1</h2>
+                            <button class="delete" id="delete-1">
+                                <img src="src/bin.png" alt="trash bin" loading="lazy">
+                            </button>
+                            </div>
+                            
+                            <div class="temperature">
+                                <img src="src/temp-30-34-warm.svg">
+                                <h3 class="temperature-1">30°C</h3>
+                            </div>
+                        </div>
+
+                        <div class="maps hidden" id="card-2">
+                            <div class="map-name">
+                                <h2 class="place-2">Place 2</h2>
+                            <button class="delete" id="delete-2">
+                                <img src="src/bin.png" alt="trash bin" loading="lazy">
+                            </button>
+                            </div>
+                            
+                            <div class="temperature">
+                                <img src="src/temp-30-34-warm.svg">
+                                <h3 class="temperature-2"></h3>
+                            </div>
+                        </div>
+
+                        <div class="maps hidden" id="card-3">
+                            <div class="map-name">
+                                <h2 class="place-3">Place 3</h2>
+                            <button class="delete" id="delete-3">
+                                <img src="src/bin.png" alt="trash bin" loading="lazy">
+                            </button>
+                            </div>
+
+                            <div class="temperature">
+                                <img src="src/temp-30-34-warm.svg">
+                                <h3 class="temperature-3">30°C</h3>
+                            </div>
+                        </div>
+                        
+                        <div class="addlocation" id="add">
+                            <button class="button" add" id="addbutton">+</button>
+                            <h2>Add Location</h2>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
